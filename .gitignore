@@ -1,0 +1,53 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Generated dataset split
+Processed_CrackDataset/
+
+# Trained model artifacts
+*.keras
+*.h5
+
+# Training and model output
+logs/
+checkpoints/
+runs/
+tensorboard/
+*.ckpt
+*.weights
+
+# Jupyter and notebook outputs
+.ipynb_checkpoints/
+
+# Environment and local configuration
+.env
+.env.*
+*.local
+.python-version
+
+# IDE and editor files
+.vscode/
+.idea/
+*.code-workspace
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary and backup files
+*.log
+*.tmp
+*.bak
+*.swp
+*~
