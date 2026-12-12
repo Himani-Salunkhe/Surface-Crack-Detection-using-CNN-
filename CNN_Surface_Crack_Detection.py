@@ -220,7 +220,7 @@ for i in range(6):
 
     plt.axis("off")
 
-plt.suptitle("Marvellous CNN Sample Training Images")
+plt.suptitle("CNN Sample Training Images")
 plt.show()
 
 
